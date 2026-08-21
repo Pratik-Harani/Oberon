@@ -2,6 +2,9 @@
 
 Oberon is a Next.js application that transforms complex agentic AI decision-making workflows into intuitive graph visualizations, allowing users to inspect, modify, and regenerate AI reasoning steps in real-time.
 
+<img width="1131" height="761" alt="Preview of Oberon's agentic workflow visualization" src="https://github.com/user-attachments/assets/41804d7e-1656-4d50-8436-3722d86601f5" />
+
+
 ##  Overview
 
 This app reveals how AI models think by visualizing their reasoning steps as an interactive graph. Users can explore every decision, tool call, and branch point in an AI's reasoning process, modify steps, and see how changes cascade through the entire workflow.
