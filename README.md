@@ -35,7 +35,7 @@ This app reveals how AI models think by visualizing their reasoning steps as an 
 ### Project Structure
 
 ```
-agent-iceberg/
+Oberon/
 ├── app/                      # Next.js App Router pages
 │   ├── page.tsx             # Landing page
 │   ├── create-project/      # Project creation & management
@@ -74,7 +74,7 @@ agent-iceberg/
 
 ```bash
 git clone <repository-url>
-cd agent-iceberg
+cd Oberon
 ```
 
 2. Install dependencies:
